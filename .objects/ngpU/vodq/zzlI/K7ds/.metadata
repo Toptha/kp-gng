@@ -1,0 +1,13 @@
+﻿{
+  "Name": "CIA-Mid Sem Result",
+  "Type": "Element",
+  "Id": "K7ds7dOw2k6mJoi6kYV6ZA",
+  "Reference": "6rKfbQuxmUadyWr9Uo3A1w/K7ds7dOw2k6mJoi6kYV6ZA",
+  "ParentRef": "6rKfbQuxmUadyWr9Uo3A1w/zzlIrRad6U2-KgbNmqW7-g",
+  "Created": "2026-02-15T17:51:53.7097174Z",
+  "Updated": "2026-02-15T17:51:53.7097174Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

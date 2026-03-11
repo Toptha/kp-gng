@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="BsgXuKOFl0ChwxmBkgHAPg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="kp.christuniversity.in/KnowledgePro/studentWiseAttendanceSummary.do" CVScreenId="a6b3fce7-7519-4c18-8ada-3451119ceb8f" CvTextArea="336, 271, 156, 16" CvTextArgument="CIA-Mid Sem Result" CvType="Text" DesignTimeRectangle="338, 263, 1261, 33" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tableRow='1' tag='TABLE' /&gt;&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td' tableCol='2' tableRow='1' tag='TD' /&gt;" Guid="903a6240-6654-4b91-96e1-d0f1b6209581" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Knowledge Pro' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="ea43b5ea5fb141dcd804161b10ce5cc6.jpg" xmlns="">0bW2ZelBX-kaEXec4xPV4Qg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

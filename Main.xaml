@@ -1,0 +1,219 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:sd2="clr-namespace:System.Data;assembly=Studio.Generated.TypedDataTable1" xmlns:sd3="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Globalization</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="889.2,1919.2" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:Double" Default="50" Name="weightESE" />
+      <Variable x:TypeArguments="x:Double" Default="15" Name="weightCIA3" />
+      <Variable x:TypeArguments="x:Double" Default="20" Name="weightCIA2" />
+      <Variable x:TypeArguments="x:Double" Default="15" Name="weightCIA1" />
+      <Variable x:TypeArguments="x:Double" Name="requiredESEMarks" />
+      <Variable x:TypeArguments="x:Double" Name="requiredPercentageRemaining" />
+      <Variable x:TypeArguments="x:Double" Name="requiredContribution" />
+      <Variable x:TypeArguments="x:Double" Name="remainingWeight" />
+      <Variable x:TypeArguments="x:Double" Name="targetPercent" />
+      <Variable x:TypeArguments="x:Double" Name="targetGPA" />
+      <Variable x:TypeArguments="x:Double" Default="0" Name="completedWeight" />
+      <Variable x:TypeArguments="x:Double" Default="0" Name="totalContribution" />
+      <Variable x:TypeArguments="sd3:DataTable" Name="dtCIA" />
+      <Variable x:TypeArguments="x:String" Name="jsScript" />
+      <Variable x:TypeArguments="x:String" Name="inputResult" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome Knowledge Pro" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="486.4,1896" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="b5a1b523-114a-475d-a8ae-c49039863dab" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="484.8,1702.4" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Login Prompt" sap:VirtualizedContainerService.HintSize="451.2,122.4" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;Please login to Knowledge Portal manually and open the CIA marks page.&#xA;Click OK once the page is fully loaded.&quot;]" />
+            <ui:InputDialog Options="{x:Null}" OptionsString="{x:Null}" DisplayName="Input Dialog" sap:VirtualizedContainerService.HintSize="451.2,273.6" sap2010:WorkflowViewState.IdRef="InputDialog_1" IsPassword="False" Label="Enter your Target GPA (out of 4.0):" Title="GPA Calculator" TopMost="False">
+              <ui:InputDialog.Result>
+                <OutArgument x:TypeArguments="x:String">[inputResult]</OutArgument>
+              </ui:InputDialog.Result>
+            </ui:InputDialog>
+            <Assign DisplayName="Parse targetGPA from input" sap:VirtualizedContainerService.HintSize="451.2,174.4" sap2010:WorkflowViewState.IdRef="Assign_1">
+              <Assign.To>
+                <OutArgument x:TypeArguments="x:Double">[targetGPA]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="x:Double">[If(Double.TryParse(inputResult, targetGPA), targetGPA, 0.0)]</InArgument>
+              </Assign.Value>
+            </Assign>
+            <Assign DisplayName="Calculate targetPercent" sap:VirtualizedContainerService.HintSize="451.2,174.4" sap2010:WorkflowViewState.IdRef="Assign_2">
+              <Assign.To>
+                <OutArgument x:TypeArguments="x:Double">[targetPercent]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="x:Double">[(targetGPA / 10.0) * 100.0]</InArgument>
+              </Assign.Value>
+            </Assign>
+            <uix:NCheckState DisplayName="Check App State 'CIA-Mid Sem Result'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="451.2,897.6" sap2010:WorkflowViewState.IdRef="NCheckState_1" ScopeIdentifier="b5a1b523-114a-475d-a8ae-c49039863dab" Version="V5">
+              <uix:NCheckState.IfExists>
+                <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="449.6,388" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NExtractDataGeneric x:TypeArguments="sd2:DataTable1" ExtractDataSettings="{x:Null}" ContinueOnError="True" DisplayName="Extract Table Data 'CIA-Mid Sem Result Sl.N…'" ExtractMetadata="&lt;extract-table get_columns_name='1' get_empty_columns='1' columns_name_source='Longest'&gt;&lt;column name='Column-0' attr='fulltext' name2='Column-0 Src' attr2='src' /&gt;&lt;column name='Column-1' attr='fulltext' name2='Column-1 Src' attr2='src' /&gt;&lt;column name='Column-2' attr='fulltext' name2='Column-2 Src' attr2='src' /&gt;&lt;column name='Column-3' attr='fulltext' /&gt;&lt;column name='Column-4' attr='fulltext' name2='Column-4 Src' attr2='src' /&gt;&lt;column name='Column-5' attr='fulltext' /&gt;&lt;column name='Column-6' attr='fulltext' /&gt;&lt;column name='Column-7' attr='fulltext' /&gt;&lt;column name='Column-8' attr='fulltext' /&gt;&lt;column name='Column-9' attr='fulltext' /&gt;&lt;column name='Column-10' attr='fulltext' /&gt;&lt;column name='Column-11' attr='fulltext' /&gt;&lt;column name='Column-12' attr='fulltext' /&gt;&lt;column name='Column-13' attr='fulltext' /&gt;&lt;column name='Column-14' attr='fulltext' /&gt;&lt;column name='Column-15' attr='fulltext' /&gt;&lt;column name='Column-16' attr='fulltext' /&gt;&lt;column name='Column-17' attr='fulltext' /&gt;&lt;column name='Column-18' attr='fulltext' /&gt;&lt;column name='Column-19' attr='fulltext' /&gt;&lt;column name='Column-20' attr='fulltext' /&gt;&lt;column name='Column-21' attr='fulltext' /&gt;&lt;column name='Column-22' attr='fulltext' /&gt;&lt;column name='Column-23' attr='fulltext' /&gt;&lt;column name='Column-24' attr='fulltext' /&gt;&lt;column name='Column-25' attr='fulltext' /&gt;&lt;column name='Column-26' attr='fulltext' /&gt;&lt;column name='Column-27' attr='fulltext' /&gt;&lt;column name='Column-28' attr='fulltext' /&gt;&lt;column name='Column-29' attr='fulltext' /&gt;&lt;column name='Column-30' attr='fulltext' /&gt;&lt;column name='Column-31' attr='fulltext' /&gt;&lt;column name='Column-32' attr='fulltext' /&gt;&lt;column name='Column-33' attr='fulltext' /&gt;&lt;column name='Column-34' attr='fulltext' /&gt;&lt;column name='Column-35' attr='fulltext' /&gt;&lt;column name='Column-36' attr='fulltext' /&gt;&lt;column name='Column-37' attr='fulltext' name2='Column-37 Src' attr2='src' /&gt;&lt;column name='Column-38' attr='fulltext' /&gt;&lt;column name='Column-39' attr='fulltext' name2='Column-39 Src' attr2='src' /&gt;&lt;column name='Column-40' attr='fulltext' /&gt;&lt;/extract-table&gt;" ExtractedData="[dtCIA]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,142.4" sap2010:WorkflowViewState.IdRef="NExtractDataGeneric`1_1" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="b5a1b523-114a-475d-a8ae-c49039863dab" Version="V5">
+                    <uix:NExtractDataGeneric.Target>
+                      <uix:TargetAnchorable BrowserURL="https://kp.christuniversity.in/KnowledgePro/studentWiseAttendanceSummary.do?method=getInternalMarkDetails" ContentHash="-JxOt1KrBEKE1JbJHpsTAg" DesignTimeRectangle="328, 263, 1282, 361" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tableRow='1' tag='TABLE' /&gt;" Guid="b6d473ad-6bf1-42e9-a46c-fa2469c92798" InformativeScreenshot="748755f95bafd140560014b4e3fb16e4.jpg" Reference="6rKfbQuxmUadyWr9Uo3A1w/fT28iDh3iUK69HfS0WhkZg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Knowledge Pro' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NExtractDataGeneric.Target>
+                  </uix:NExtractDataGeneric>
+                  <uix:NInjectJsScript InputParameter="{x:Null}" ScriptOutput="{x:Null}" DisplayName="Inject GPA Calculator into CIA Table" sap:VirtualizedContainerService.HintSize="416,185.6" sap2010:WorkflowViewState.IdRef="NInjectJsScript_1" ScopeIdentifier="b5a1b523-114a-475d-a8ae-c49039863dab" ScriptCode="[System.IO.File.ReadAllText(&quot;js/script.js&quot;).Replace(&quot;##TARGET##&quot;, targetPercent.ToString(&quot;F2&quot;, System.Globalization.CultureInfo.InvariantCulture))]" Version="V3">
+                    <uix:NInjectJsScript.Target>
+                      <uix:TargetAnchorable BrowserURL="https://kp.christuniversity.in/KnowledgePro/studentWiseAttendanceSummary.do?method=getInternalMarkDetails" ContentHash="-JxOt1KrBEKE1JbJHpsTAg" DesignTimeRectangle="328, 263, 1282, 361" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tableRow='1' tag='TABLE' /&gt;" Guid="c1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c6" InformativeScreenshot="748755f95bafd140560014b4e3fb16e4.jpg" Reference="6rKfbQuxmUadyWr9Uo3A1w/fT28iDh3iUK69HfS0WhkZg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Knowledge Pro' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NInjectJsScript.Target>
+                  </uix:NInjectJsScript>
+                </Sequence>
+              </uix:NCheckState.IfExists>
+              <uix:NCheckState.IfNotExists>
+                <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="449.6,173.6" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Error - Page Not Found" sap:VirtualizedContainerService.HintSize="416,113.6" sap2010:WorkflowViewState.IdRef="MessageBox_2" Text="[&quot;CIA-Mid Sem Result table was not found on the page. Please make sure you are on the correct page and try again.&quot;]" />
+                </Sequence>
+              </uix:NCheckState.IfNotExists>
+              <uix:NCheckState.Target>
+                <uix:TargetAnchorable BrowserURL="kp.christuniversity.in/KnowledgePro/studentWiseAttendanceSummary.do" CVScreenId="a6b3fce7-7519-4c18-8ada-3451119ceb8f" ContentHash="BsgXuKOFl0ChwxmBkgHAPg" CvTextArea="336, 271, 156, 16" CvTextArgument="CIA-Mid Sem Result" CvType="Text" DesignTimeRectangle="338, 263, 1261, 33" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tableRow='1' tag='TABLE' /&gt;&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td' tableCol='2' tableRow='1' tag='TD' /&gt;" Guid="903a6240-6654-4b91-96e1-d0f1b6209581" InformativeScreenshot="ea43b5ea5fb141dcd804161b10ce5cc6.jpg" Reference="6rKfbQuxmUadyWr9Uo3A1w/K7ds7dOw2k6mJoi6kYV6ZA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Knowledge Pro' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NCheckState.Target>
+            </uix:NCheckState>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-9, -9, 1938, 1098" BrowserType="Chrome" ContentHash="05XU6zDoBUauata0Q4wk4g" IconBase64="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" InformativeScreenshot="b20a93feaf762d17a3447add6bc7f520.jpg" Reference="6rKfbQuxmUadyWr9Uo3A1w/zzlIrRad6U2-KgbNmqW7-g" Selector="&lt;html app='chrome.exe' title='Knowledge Pro' /&gt;" Url="https://kp.christuniversity.in/KnowledgePro/studentWiseAttendanceSummary.do?method=getInternalMarkDetails" Version="V2">
+          <uix:TargetApp.Arguments>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.Arguments>
+          <uix:TargetApp.WorkingDirectory>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.WorkingDirectory>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

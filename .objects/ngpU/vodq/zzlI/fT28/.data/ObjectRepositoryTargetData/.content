@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-JxOt1KrBEKE1JbJHpsTAg" Reference="6rKfbQuxmUadyWr9Uo3A1w/fT28iDh3iUK69HfS0WhkZg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://kp.christuniversity.in/KnowledgePro/studentWiseAttendanceSummary.do?method=getInternalMarkDetails" DesignTimeRectangle="328, 263, 1282, 361" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tableRow='1' tag='TABLE' /&gt;" Guid="b6d473ad-6bf1-42e9-a46c-fa2469c92798" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Knowledge Pro' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="748755f95bafd140560014b4e3fb16e4.jpg" xmlns="">0G4xEUvq79Eq5Ni3DsR3_ow</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">ExtractDataGeneric</x:String>
+    <x:Null x:Key="NextLinkTarget" />
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
